@@ -10,4 +10,4 @@
 
 </body>
 </html> 
-<a href="https://www.Frodogames.net">This is a link</a>
+<a href="https://www.Frodogames.net">Frodogames a mcpe server</a>
